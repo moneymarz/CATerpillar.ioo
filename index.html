@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>CATerpillar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="hud">
+    <div class="hud-pill">Score: <span id="scoreValue">0</span></div>
+    <div class="hud-pill">Best: <span id="highScoreValue">0</span></div>
+  </div>
+
+  <div id="canvasWrap">
+    <canvas id="gameCanvas"></canvas>
+  </div>
+
+  <div id="startScreen" class="overlay">
+    <div class="panel">
+      <h1>CAT<span class="accent">erpillar</span></h1>
+      <p class="subtitle">Eat leaves. Grow from a tiny kitten into a giant fluffy CATerpillar.</p>
+      <button id="startBtn" class="btn btn-primary">Play</button>
+      <p class="hint">
+        <strong>Desktop:</strong> Arrow Keys / WASD<br>
+        <strong>Mobile:</strong> Swipe to steer
+      </p>
+    </div>
+  </div>
+
+  <div id="gameOverScreen" class="overlay hidden">
+    <div class="panel">
+      <h1>Game Over</h1>
+      <p class="subtitle" id="gameOverMessage">Your CATerpillar ran out of road.</p>
+      <div class="statsRow">
+        <div class="statBox">
+          <span class="statLabel">Score</span>
+          <span class="statValue" id="finalScoreValue">0</span>
+        </div>
+        <div class="statBox">
+          <span class="statLabel">Best</span>
+          <span class="statValue" id="finalHighScoreValue">0</span>
+        </div>
+      </div>
+      <button id="restartBtn" class="btn btn-primary">Restart</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
